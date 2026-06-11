@@ -10,6 +10,17 @@ docker compose up --build
 
 Then open http://localhost:3000.
 
+## Run The Slow Version
+
+The intentionally slow baseline lives on the `slow-version` branch.
+
+```bash
+git checkout slow-version
+docker compose up --build
+```
+
+Switch back to `main` for the optimized build.
+
 ## Local Development
 
 If you have Node.js installed locally:
